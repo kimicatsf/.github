@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-primary-reverse-1052.png">
+    <img src="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-in-san-francisco.png" width="100%" alt="Kimi peeks out of cable car 77 between the Golden Gate Bridge, the Painted Ladies and the Ferry Building.">
   </picture>
 </p>
 
