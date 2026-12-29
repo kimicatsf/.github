@@ -18,7 +18,3 @@
 <p align="center">
   <a href="https://www.instagram.com/kimicatsf/"><strong>@kimicatsf on Instagram</strong></a> &nbsp; · &nbsp; <a href="https://kimicatsf.com/"><strong>kimicatsf.com</strong></a>
 </p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-77.png" width="640" alt="Kimi’s spotted paws reach for his number 77 race car.">
-</p>
