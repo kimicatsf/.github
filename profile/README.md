@@ -4,10 +4,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi.jpg" width="300" alt="Kimi looking up with both spotted front paws stretched out on the floor.">
-</p>
-
 <h2 align="center">Who’s driving car 77?</h2>
 
 <p align="center">
