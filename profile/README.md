@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  We write the code for his website. He occasionally contributes a keystroke.
+  We write the code for his website. Kimi inspects every change, purring the whole time.
 </p>
 
 <p align="center">
