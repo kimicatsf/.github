@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-in-san-francisco.png" width="100%" alt="Kimi peeks out of cable car 77 between the Golden Gate Bridge, the Painted Ladies and the Ferry Building.">
+    <img src="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-primary-color-1052.png" width="360" alt="Kimi’s green eyes, six freckles and hand-drawn name">
   </picture>
 </p>
 
