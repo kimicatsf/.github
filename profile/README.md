@@ -1,6 +1,7 @@
 <p align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-primary-color-1052.png" width="360" alt="Kimi’s green eyes, six freckles and hand-drawn name">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-primary-dark-1052.png">
+    <img src="https://raw.githubusercontent.com/kimicatsf/.github/main/profile/kimi-primary-color-1052.png" width="360" alt="Kimi’s seafoam eyes, six freckles and hand-drawn name">
   </picture>
 </p>
 
